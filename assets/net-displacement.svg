@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="948" height="1659" viewBox="0 0 948 1659">
+ <defs><radialGradient id="pull"><stop stop-color="rgb(180,25,128)"/><stop offset="1" stop-color="rgb(128,128,128)"/></radialGradient></defs>
+ <path fill="rgb(128,128,128)" d="M0 0h948v1659H0z"/>
+ <ellipse cx="476" cy="741" rx="48" ry="43" fill="url(#pull)"/>
+</svg>
